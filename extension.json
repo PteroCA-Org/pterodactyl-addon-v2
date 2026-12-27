@@ -1,0 +1,12 @@
+{
+    "id": "pteroca",
+    "name": "PteroCA Pterodactyl Addon",
+    "version": "1.0.0",
+    "description": "Lets PteroCA create client API keys and sign users in with single sign-on.",
+    "author": "PteroCA.com",
+    "icon": "plug",
+    "provider": "Pteroca\\PterodactylAddon\\PterocaProvider",
+    "autoload": { "Pteroca\\PterodactylAddon\\": "src" },
+    "requires": { "panel": ">=2.0.0 <3.0" },
+    "routes": { "root": ["pteroca"] }
+}
